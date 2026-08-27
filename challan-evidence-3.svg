@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 350" width="100%" height="100%">
+  <defs>
+    <linearGradient id="scooterBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#475569"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="350" fill="url(#scooterBg)"/>
+  <!-- Two Wheeler Rider -->
+  <circle cx="285" cy="115" r="16" fill="#fbcfe8"/> <!-- Head without helmet -->
+  <circle cx="340" cy="125" r="14" fill="#fbcfe8"/> <!-- Pillion without helmet -->
+  <rect x="270" y="135" width="30" height="50" rx="6" fill="#0284c7"/>
+  <rect x="330" y="140" width="25" height="45" rx="6" fill="#10b981"/>
+  <!-- Scooter Body -->
+  <path d="M240,210 L300,210 L350,190 L390,220 L240,220 Z" fill="#6366f1"/>
+  <circle cx="240" cy="240" r="22" fill="#000000" stroke="#cbd5e1" stroke-width="4"/>
+  <circle cx="380" cy="240" r="22" fill="#000000" stroke="#cbd5e1" stroke-width="4"/>
+  <!-- Number Plate -->
+  <rect x="370" y="195" width="80" height="20" rx="3" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="410" y="209" font-family="monospace" font-size="9" font-weight="bold" fill="#000000" text-anchor="middle">DL 4C AF 9012</text>
+  <!-- HUD -->
+  <rect x="15" y="15" width="240" height="65" rx="6" fill="#000000" opacity="0.7"/>
+  <text x="25" y="34" font-family="monospace" font-size="11" fill="#fb923c">DELHI TRAFFIC CCTV 108</text>
+  <text x="25" y="50" font-family="monospace" font-size="10" fill="#f87171">AI_FLAG: NO_HELMET_DETECTED</text>
+  <text x="25" y="65" font-family="monospace" font-size="10" fill="#cbd5e1">RAJOURI GARDEN JUNCTION</text>
+</svg>

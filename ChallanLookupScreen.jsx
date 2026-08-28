@@ -1,8 +1,8 @@
 import { useState } from 'react';
-import { useLanguage } from '../utils/i18n';
-import { useApp } from '../context/AppContext';
-import { lookupChallan } from '../utils/api';
-import { MOCK_CHALLANS } from '../../server/mockData';
+import { useLanguage } from './i18n';
+import { useApp } from './AppContext';
+import { lookupChallan } from './api';
+import { MOCK_CHALLANS } from './mockData';
 
 const DEMO_CHALLANS = ['TS09EF1234', 'MH12AB5678', 'DL4CAF9012'];
 

@@ -1,4 +1,4 @@
-import { useLanguage } from '../utils/i18n';
+import { useLanguage } from './i18n';
 
 const STEP_LABELS = ['stepLogin', 'stepLookup', 'stepCheck', 'stepEvidence', 'stepLetter', 'stepTrack'];
 

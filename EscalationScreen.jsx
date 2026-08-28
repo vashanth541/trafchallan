@@ -1,8 +1,8 @@
 import { useState, useEffect } from 'react';
-import { useLanguage } from '../utils/i18n';
-import { useApp } from '../context/AppContext';
-import { getEscalationGuide } from '../utils/api';
-import LoadingSkeleton from '../components/LoadingSkeleton';
+import { useLanguage } from './i18n';
+import { useApp } from './AppContext';
+import { getEscalationGuide } from './api';
+import LoadingSkeleton from './LoadingSkeleton';
 
 export default function EscalationScreen() {
   const { t, language } = useLanguage();

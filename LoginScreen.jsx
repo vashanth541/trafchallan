@@ -1,6 +1,6 @@
 import { useState } from 'react';
-import { useLanguage } from '../utils/i18n';
-import { useApp } from '../context/AppContext';
+import { useLanguage } from './i18n';
+import { useApp } from './AppContext';
 
 export default function LoginScreen() {
   const { t } = useLanguage();

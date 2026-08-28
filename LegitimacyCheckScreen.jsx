@@ -1,10 +1,10 @@
 import { useState } from 'react';
-import { useLanguage } from '../utils/i18n';
-import { useApp } from '../context/AppContext';
-import { checkLegitimacy } from '../utils/api';
-import { DISPUTE_REASONS, FOLLOW_UP_QUESTIONS } from '../../server/mockData';
-import VerdictCard from '../components/VerdictCard';
-import LoadingSkeleton from '../components/LoadingSkeleton';
+import { useLanguage } from './i18n';
+import { useApp } from './AppContext';
+import { checkLegitimacy } from './api';
+import { DISPUTE_REASONS, FOLLOW_UP_QUESTIONS } from './mockData';
+import VerdictCard from './VerdictCard';
+import LoadingSkeleton from './LoadingSkeleton';
 
 export default function LegitimacyCheckScreen() {
   const { t, language } = useLanguage();

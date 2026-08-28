@@ -1,15 +1,15 @@
-import { useApp } from './context/AppContext';
-import DemoBanner from './components/DemoBanner';
-import Header from './components/Header';
-import ProgressBar from './components/ProgressBar';
+import { useApp } from './AppContext';
+import DemoBanner from './DemoBanner';
+import Header from './Header';
+import ProgressBar from './ProgressBar';
 
-import LoginScreen from './screens/LoginScreen';
-import ChallanLookupScreen from './screens/ChallanLookupScreen';
-import LegitimacyCheckScreen from './screens/LegitimacyCheckScreen';
-import EvidenceChecklistScreen from './screens/EvidenceChecklistScreen';
-import DisputeLetterScreen from './screens/DisputeLetterScreen';
-import StatusTrackerScreen from './screens/StatusTrackerScreen';
-import EscalationScreen from './screens/EscalationScreen';
+import LoginScreen from './LoginScreen';
+import ChallanLookupScreen from './ChallanLookupScreen';
+import LegitimacyCheckScreen from './LegitimacyCheckScreen';
+import EvidenceChecklistScreen from './EvidenceChecklistScreen';
+import DisputeLetterScreen from './DisputeLetterScreen';
+import StatusTrackerScreen from './StatusTrackerScreen';
+import EscalationScreen from './EscalationScreen';
 
 export default function App() {
   const { state } = useApp();

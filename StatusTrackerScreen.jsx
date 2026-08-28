@@ -1,10 +1,10 @@
 import { useState, useEffect } from 'react';
-import { useLanguage } from '../utils/i18n';
-import { useApp } from '../context/AppContext';
-import { lookupDisputeStatus, explainStatus } from '../utils/api';
-import { MOCK_DISPUTE_STATUSES } from '../../server/mockData';
-import Timeline from '../components/Timeline';
-import LoadingSkeleton from '../components/LoadingSkeleton';
+import { useLanguage } from './i18n';
+import { useApp } from './AppContext';
+import { lookupDisputeStatus, explainStatus } from './api';
+import { MOCK_DISPUTE_STATUSES } from './mockData';
+import Timeline from './Timeline';
+import LoadingSkeleton from './LoadingSkeleton';
 
 const DEMO_TRACKING_IDS = ['DSP-2026-84213', 'DSP-2026-55102', 'DSP-2026-33089', 'DSP-2026-10045'];
 

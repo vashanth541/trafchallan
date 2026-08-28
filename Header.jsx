@@ -1,4 +1,4 @@
-import { useLanguage } from '../utils/i18n';
+import { useLanguage } from './i18n';
 
 export default function Header() {
   const { t, toggleLanguage, language } = useLanguage();
